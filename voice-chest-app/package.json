@@ -1,0 +1,14 @@
+{
+  "name": "voice-chest-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple mobile voice deposit app prototype.",
+  "main": "server.js",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14151f">
+  <title>Hlasová truhlica</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="screen" aria-labelledby="appTitle">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Denný vklad</p>
+          <h1 id="appTitle">Hlasová truhlica</h1>
+        </div>
+        <a class="icon-link" href="mailto:admin@example.com" aria-label="Kontakt">?</a>
+      </div>
+
+      <section id="loginCard" class="auth-card" aria-label="Prihlásenie">
+        <p class="auth-title">Prihlás sa, aby sme vedeli, komu vklad patrí.</p>
+        <button id="googleLoginButton" class="google-button" type="button">
+          <span>G</span>
+          Pokračovať cez Google
+        </button>
+        <div class="test-login">
+          <input id="nameInput" type="text" autocomplete="name" placeholder="Meno">
+          <input id="emailInput" type="email" autocomplete="email" placeholder="E-mail">
+          <button id="saveProfileButton" type="button">Uložiť test profil</button>
+        </div>
+      </section>
+
+      <div id="userPill" class="user-pill" hidden>
+        <span id="userName"></span>
+        <button id="logoutButton" type="button">Odhlásiť</button>
+      </div>
+
+      <div class="chest-wrap" aria-hidden="true">
+        <img class="chest" src="chest.png" alt="">
+        <div class="glow"></div>
+      </div>
+
+      <p id="status" class="status">Stlač tlačidlo a povedz, čo si dnes robil.</p>
+
+      <button id="recordButton" class="record-button" type="button" aria-describedby="status">
+        <span class="record-dot"></span>
+        <span id="recordLabel">Nahrať vklad</span>
+      </button>
+
+      <label class="consent">
+        <input id="consent" type="checkbox">
+        <span>Súhlasím s nahraním hlasu a prepisom textu pre administrátora.</span>
+      </label>
+
+      <div id="resultCard" class="result-card" hidden>
+        <p class="result-title">Tvoje vklady boli zaznamenané.</p>
+        <p id="transcriptPreview"></p>
+      </div>
+
+      <footer class="footer">
+        <a href="privacy.html">Súkromie</a>
+        <span>·</span>
+        <a href="mailto:admin@example.com">Kontakt</a>
+      </footer>
+    </section>
+  </main>
+
+  <div id="celebration" class="celebration" hidden>
+    <div class="spark s1"></div>
+    <div class="spark s2"></div>
+    <div class="spark s3"></div>
+    <div class="spark s4"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

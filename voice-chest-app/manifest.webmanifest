@@ -1,0 +1,10 @@
+{
+  "name": "Hlasová truhlica",
+  "short_name": "Truhlica",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14151f",
+  "theme_color": "#14151f",
+  "lang": "sk",
+  "icons": []
+}
